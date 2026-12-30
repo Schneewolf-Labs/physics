@@ -1,0 +1,10 @@
+name = "SchneewolfPhysics"
+version = "0.1.0"
+defaultTargets = ["SchneewolfPhysics"]
+
+[[lean_lib]]
+name = "SchneewolfPhysics"
+globs = ["SchneewolfPhysics"]
+moreLeanArgs = ["-j1", "-s65536"]
+
+# Zero external dependencies by default (pure Lean 4 kernel proofs).

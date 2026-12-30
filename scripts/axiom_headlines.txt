@@ -1,0 +1,40 @@
+# Explicit list of headline theorems audited by scripts/verify_lean.sh.
+# Every theorem referenced in problems/*/claims/*.md must appear here.
+
+# Baseline sanity check
+SchneewolfPhysics.add_zero_right
+
+# Claim C1 — Classical Bell-CHSH Local Hidden-Variable Bound
+SchneewolfPhysics.Quantum.chshDet_eq_pm2
+SchneewolfPhysics.Quantum.chshDet_sq_eq_four
+SchneewolfPhysics.Quantum.chshDet_bounds
+SchneewolfPhysics.Quantum.lhv_chsh_bound
+SchneewolfPhysics.Quantum.lhv_chsh_sq_le
+
+# Claim C2 — Universal Dimension-Independent Algebraic Tsirelson Bound
+SchneewolfPhysics.Quantum.CHSHObservables.landau_identity
+SchneewolfPhysics.Quantum.CHSHObservables.tsirelson_sos_identity
+SchneewolfPhysics.Quantum.PositiveState.cauchy_schwarz_self_adjoint
+SchneewolfPhysics.Quantum.PositiveState.tsirelson_operator_sq_bound
+SchneewolfPhysics.Quantum.PositiveState.tsirelson_expectation_sq_bound
+
+# Claim C3 — Exact 2-Qubit Quantum Witness over Q[sqrt(2)]
+SchneewolfPhysics.Quantum.QSqrt2.nonneg_sq
+SchneewolfPhysics.Quantum.tsirelson_witness_eigenvector
+SchneewolfPhysics.Quantum.tsirelson_witness_expectation
+SchneewolfPhysics.Quantum.tsirelson_witness_sq_eq_eight
+SchneewolfPhysics.Quantum.tsirelson_witness_violates_bell
+SchneewolfPhysics.Quantum.tsirelson_witness_annihilates_sos
+
+# Claim C4 — State-Independent Quantum Contextuality (Peres-Mermin & Kochen-Specker)
+SchneewolfPhysics.Quantum.pmOp_hermitian
+SchneewolfPhysics.Quantum.pmOp_involutory
+SchneewolfPhysics.Quantum.pmOp_rows_commute
+SchneewolfPhysics.Quantum.pmOp_cols_commute
+SchneewolfPhysics.Quantum.pmOp_row_products
+SchneewolfPhysics.Quantum.pmOp_col_products
+SchneewolfPhysics.Quantum.peres_mermin_no_noncontextual_assignment
+SchneewolfPhysics.Quantum.cabello_nonzero
+SchneewolfPhysics.Quantum.cabello_distinct_rays
+SchneewolfPhysics.Quantum.cabello_bases_orthogonal
+SchneewolfPhysics.Quantum.kochen_specker_18_uncolorable
